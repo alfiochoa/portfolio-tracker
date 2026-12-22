@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T17:53:34Z",
+  "generatedAt": "2026-12-22T15:51:44Z",
   "source": {"name":"Vanguard (official) + Yahoo Finance (unofficial)","kind":"vanguard+yahoo"},
   "state": "ok",
-  "warning": "Vanguard failed for 8 of 8 funds; their newest days come from Yahoo and the previous file: us500: the page gives 2 different latest NAVs; europe: the page gives 2 different latest NAVs; emerging: the page gives no latest NAV (navPrices); smallcap: the page gives 2 different latest NAVs; japan: the page gives 2 different latest NAVs; eurogov: the page gives no latest NAV (navPrices); eurocorp: the page gives no latest NAV (navPrices); euroinfl: the page gives no latest NAV (navPrices)",
+  "warning": "Vanguard failed for 8 of 8 funds; their newest days come from Yahoo and the previous file: us500: the page gives 2 different latest NAVs; europe: the page gives no latest NAV (navPrices); emerging: the page gives no latest NAV (navPrices); smallcap: the page gives no latest NAV (navPrices); japan: the page gives no latest NAV (navPrices); eurogov: the page gives no latest NAV (navPrices); eurocorp: the page gives 2 different latest NAVs; euroinfl: the page gives no latest NAV (navPrices)",
   "funds": {
     "us500": {
       "currency": "EUR",
@@ -143,7 +143,7 @@
     "europe": {
       "currency": "EUR",
       "fetchedAt": "2026-12-21T17:53:34Z",
-      "vanguard": {"error":"the page gives 2 different latest NAVs"},
+      "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-22",285.4112],
         ["2026-06-23",283.3339],
@@ -415,7 +415,7 @@
     "smallcap": {
       "currency": "EUR",
       "fetchedAt": "2026-12-21T17:53:34Z",
-      "vanguard": {"error":"the page gives 2 different latest NAVs"},
+      "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-22",353.1956],
         ["2026-06-23",349.9574],
@@ -551,7 +551,7 @@
     "japan": {
       "currency": "EUR",
       "fetchedAt": "2026-12-21T17:53:34Z",
-      "vanguard": {"error":"the page gives 2 different latest NAVs"},
+      "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-22",320.5894],
         ["2026-06-23",311.9686],
@@ -823,7 +823,7 @@
     "eurocorp": {
       "currency": "EUR",
       "fetchedAt": "2026-12-21T17:53:34Z",
-      "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
+      "vanguard": {"error":"the page gives 2 different latest NAVs"},
       "bars": [
         ["2026-06-22",117.5234],
         ["2026-06-23",117.6885],
