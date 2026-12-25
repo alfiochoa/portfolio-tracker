@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T15:40:51Z",
+  "generatedAt": "2026-12-25T15:41:38Z",
   "source": {"name":"Vanguard (official) + Yahoo Finance (unofficial)","kind":"vanguard+yahoo"},
   "state": "ok",
-  "warning": "Vanguard failed for 8 of 8 funds; their newest days come from Yahoo and the previous file: us500: the page gives 2 different latest NAVs; europe: the page gives no latest NAV (navPrices); emerging: the page gives no latest NAV (navPrices); smallcap: the page gives no latest NAV (navPrices); japan: the page gives no latest NAV (navPrices); eurogov: the page gives no latest NAV (navPrices); eurocorp: the page gives no latest NAV (navPrices); euroinfl: the page gives no latest NAV (navPrices)",
+  "warning": "Vanguard failed for 8 of 8 funds; their newest days come from Yahoo and the previous file: us500: the page gives no latest NAV (navPrices); europe: the page gives 2 different latest NAVs; emerging: the page gives no latest NAV (navPrices); smallcap: the page gives no latest NAV (navPrices); japan: the page gives no latest NAV (navPrices); eurogov: the page gives no latest NAV (navPrices); eurocorp: the page gives no latest NAV (navPrices); euroinfl: the page gives no latest NAV (navPrices)",
   "funds": {
     "us500": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
-      "vanguard": {"error":"the page gives 2 different latest NAVs"},
+      "fetchedAt": "2026-12-25T15:41:38Z",
+      "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-23",570.1557],
         ["2026-06-24",571.6819],
@@ -138,13 +138,14 @@
         ["2026-12-16",577.1562],
         ["2026-12-17",594.7002],
         ["2026-12-21",606.8311],
-        ["2026-12-22",604.661]
+        ["2026-12-22",604.661],
+        ["2026-12-23",611.5172]
       ]
     },
     "europe": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
-      "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
+      "fetchedAt": "2026-12-25T15:41:38Z",
+      "vanguard": {"error":"the page gives 2 different latest NAVs"},
       "bars": [
         ["2026-06-23",283.3339],
         ["2026-06-24",284.234],
@@ -275,12 +276,13 @@
         ["2026-12-16",282.992],
         ["2026-12-17",286.2205],
         ["2026-12-21",290.9466],
-        ["2026-12-22",293.1621]
+        ["2026-12-22",293.1621],
+        ["2026-12-23",295.4886]
       ]
     },
     "emerging": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
+      "fetchedAt": "2026-12-25T15:41:38Z",
       "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-23",274.3604],
@@ -412,12 +414,13 @@
         ["2026-12-16",243.3724],
         ["2026-12-17",247.0266],
         ["2026-12-21",252.4218],
-        ["2026-12-22",248.5478]
+        ["2026-12-22",248.5478],
+        ["2026-12-23",248.1668]
       ]
     },
     "smallcap": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
+      "fetchedAt": "2026-12-25T15:41:38Z",
       "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-23",349.9574],
@@ -549,12 +552,13 @@
         ["2026-12-16",347.8827],
         ["2026-12-17",353.0142],
         ["2026-12-18",356.9667],
-        ["2026-12-22",357.1727]
+        ["2026-12-22",357.1727],
+        ["2026-12-23",359.472]
       ]
     },
     "japan": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
+      "fetchedAt": "2026-12-25T15:41:38Z",
       "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-23",311.9686],
@@ -686,12 +690,13 @@
         ["2026-12-16",304.1818],
         ["2026-12-17",311.341],
         ["2026-12-18",314.4927],
-        ["2026-12-22",320.6204]
+        ["2026-12-22",320.6204],
+        ["2026-12-23",318.8829]
       ]
     },
     "eurogov": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
+      "fetchedAt": "2026-12-25T15:41:38Z",
       "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-23",115.548],
@@ -823,12 +828,13 @@
         ["2026-12-16",114.5183],
         ["2026-12-17",113.9891],
         ["2026-12-21",113.8115],
-        ["2026-12-22",113.5404]
+        ["2026-12-22",113.5404],
+        ["2026-12-23",113.2935]
       ]
     },
     "eurocorp": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
+      "fetchedAt": "2026-12-25T15:41:38Z",
       "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-23",117.6885],
@@ -960,12 +966,13 @@
         ["2026-12-16",117.3124],
         ["2026-12-17",116.8644],
         ["2026-12-21",116.8574],
-        ["2026-12-22",116.7692]
+        ["2026-12-22",116.7692],
+        ["2026-12-23",116.6499]
       ]
     },
     "euroinfl": {
       "currency": "EUR",
-      "fetchedAt": "2026-12-24T15:40:51Z",
+      "fetchedAt": "2026-12-25T15:41:38Z",
       "vanguard": {"error":"the page gives no latest NAV (navPrices)"},
       "bars": [
         ["2026-06-23",133.5151],
@@ -1097,7 +1104,8 @@
         ["2026-12-16",131.6173],
         ["2026-12-17",131.3658],
         ["2026-12-21",131.5636],
-        ["2026-12-22",131.4211]
+        ["2026-12-22",131.4211],
+        ["2026-12-23",130.8918]
       ]
     }
   }
